@@ -1,0 +1,11 @@
+campaign_id,client_id,name,channel,objective,started_on,ended_on,daily_call_cap
+1,1,Inbound main line,inbound,book_appointment,2026-05-01,,
+2,1,Six-month recall,outbound,book_appointment,2026-06-01,,90
+3,2,Inbound main line,inbound,book_appointment,2026-06-01,,
+4,2,Autumn tune-up,outbound,book_appointment,2026-09-15,2026-11-15,70
+5,3,Inbound main line,inbound,book_appointment,2026-04-15,,
+6,3,Lapsed client reactivation,outbound,book_appointment,2026-07-01,,60
+7,4,Inbound main line,inbound,support_triage,2026-03-01,,
+8,5,Web lead follow-up,outbound,qualify_lead,2026-07-01,,220
+9,6,Inbound main line,inbound,book_appointment,2026-06-15,,
+10,6,Trial follow-up,outbound,book_appointment,2026-08-01,,45

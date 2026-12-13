@@ -1,0 +1,11 @@
+intent_id,name,category
+1,book_appointment,booking
+2,reschedule_appointment,booking
+3,cancel_appointment,booking
+4,pricing_question,sales
+5,service_available,sales
+6,insurance_coverage,billing
+7,billing_dispute,billing
+8,emergency,support
+9,speak_to_human,support
+10,hours_and_location,support

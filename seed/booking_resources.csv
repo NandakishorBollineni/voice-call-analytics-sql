@@ -1,0 +1,17 @@
+resource_id,client_id,name,kind
+1,1,Dr. Alice Moreau,practitioner
+2,1,Dr. Peter Lang,practitioner
+3,1,Hygiene Room 1,room
+4,1,Hygiene Room 2,room
+5,2,Truck 1 - Dev,technician
+6,2,Truck 2 - Marco,technician
+7,2,Truck 3 - Sam,technician
+8,3,Nadia - injector,practitioner
+9,3,Room A,room
+10,3,Room B,room
+11,4,Intake desk 1,practitioner
+12,4,Intake desk 2,practitioner
+13,5,Closer - Priya,closer
+14,5,Closer - Tom,closer
+15,6,Studio 1,room
+16,6,Studio 2,room

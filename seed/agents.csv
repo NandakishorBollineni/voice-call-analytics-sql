@@ -1,0 +1,10 @@
+agent_id,client_id,name,direction,language,phone_e164
+1,1,Front Desk,inbound,en-US,+14155550111
+2,1,Recall Dialler,outbound,en-US,+14155550112
+3,2,Service Line,inbound,en-US,+13125550121
+4,2,Tune-up Outreach,outbound,en-US,+13125550122
+5,3,Concierge,inbound,en-US,+13105550131
+6,3,Reactivation,outbound,en-US,+13105550132
+7,4,Intake Screener,inbound,en-US,+12125550141
+8,5,Lead Qualifier,outbound,en-US,+16025550151
+9,6,Membership Line,inbound,en-US,+4420712550161

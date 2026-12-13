@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: voice-call-analytics-db
+    environment:
+      POSTGRES_USER: vca
+      POSTGRES_PASSWORD: vca
+      POSTGRES_DB: vca
+    ports:
+      - "5433:5432"
+    volumes:
+      - vca-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vca -d vca"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  vca-data:

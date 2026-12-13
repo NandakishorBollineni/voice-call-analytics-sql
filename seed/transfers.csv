@@ -1,0 +1,472 @@
+transfer_id,call_id,department,queue,requested_at,answered_at,abandoned
+1,1,Front desk overflow,brightsmile-dental-queue,2026-08-01T17:18:50-04:00,2026-08-01T17:19:40-04:00,false
+2,6,Front desk overflow,brightsmile-dental-queue,2026-08-03T11:44:33-04:00,2026-08-03T11:46:39-04:00,false
+3,25,Front desk overflow,brightsmile-dental-queue,2026-08-05T11:02:33-04:00,2026-08-05T11:03:15-04:00,false
+4,33,Front desk overflow,brightsmile-dental-queue,2026-08-07T14:20:32-04:00,2026-08-07T14:21:26-04:00,false
+5,35,Front desk overflow,brightsmile-dental-queue,2026-08-08T13:27:56-04:00,2026-08-08T13:30:41-04:00,false
+6,51,Front desk overflow,brightsmile-dental-queue,2026-08-12T14:46:49-04:00,2026-08-12T14:47:19-04:00,false
+7,60,Front desk overflow,brightsmile-dental-queue,2026-08-13T11:38:05-04:00,,true
+8,61,Front desk overflow,brightsmile-dental-queue,2026-08-13T17:24:43-04:00,2026-08-13T17:27:34-04:00,false
+9,77,Front desk overflow,brightsmile-dental-queue,2026-08-15T14:26:06-04:00,2026-08-15T14:27:00-04:00,false
+10,97,Front desk overflow,brightsmile-dental-queue,2026-08-19T11:12:16-04:00,2026-08-19T11:14:06-04:00,false
+11,106,Front desk overflow,brightsmile-dental-queue,2026-08-21T17:12:03-04:00,,true
+12,131,Front desk overflow,brightsmile-dental-queue,2026-08-27T18:17:28-04:00,2026-08-27T18:18:39-04:00,false
+13,132,Front desk overflow,brightsmile-dental-queue,2026-08-27T16:53:19-04:00,2026-08-27T16:53:44-04:00,false
+14,138,Front desk overflow,brightsmile-dental-queue,2026-08-27T14:50:53-04:00,,true
+15,148,Front desk overflow,brightsmile-dental-queue,2026-08-29T16:23:54-04:00,2026-08-29T16:24:47-04:00,false
+16,169,Front desk overflow,brightsmile-dental-queue,2026-09-02T11:40:47-04:00,,true
+17,178,Front desk overflow,brightsmile-dental-queue,2026-09-03T12:56:16-04:00,2026-09-03T12:58:51-04:00,false
+18,194,Front desk overflow,brightsmile-dental-queue,2026-09-05T11:50:55-04:00,2026-09-05T11:52:27-04:00,false
+19,196,Front desk overflow,brightsmile-dental-queue,2026-09-07T15:29:43-04:00,2026-09-07T15:32:27-04:00,false
+20,202,Front desk overflow,brightsmile-dental-queue,2026-09-07T11:39:53-04:00,2026-09-07T11:41:46-04:00,false
+21,221,Front desk overflow,brightsmile-dental-queue,2026-09-10T14:15:30-04:00,2026-09-10T14:17:08-04:00,false
+22,224,Front desk overflow,brightsmile-dental-queue,2026-09-11T13:45:09-04:00,2026-09-11T13:47:47-04:00,false
+23,242,Front desk overflow,brightsmile-dental-queue,2026-09-15T11:19:16-04:00,,true
+24,247,Front desk overflow,brightsmile-dental-queue,2026-09-15T09:09:35-04:00,2026-09-15T09:11:45-04:00,false
+25,248,Front desk overflow,brightsmile-dental-queue,2026-09-15T17:08:35-04:00,2026-09-15T17:10:28-04:00,false
+26,250,Front desk overflow,brightsmile-dental-queue,2026-09-15T17:00:45-04:00,,true
+27,258,Front desk overflow,brightsmile-dental-queue,2026-09-16T10:16:11-04:00,2026-09-16T10:17:43-04:00,false
+28,272,Front desk overflow,brightsmile-dental-queue,2026-09-19T18:14:31-04:00,,true
+29,277,Front desk overflow,brightsmile-dental-queue,2026-09-21T12:28:39-04:00,2026-09-21T12:30:36-04:00,false
+30,279,Front desk overflow,brightsmile-dental-queue,2026-09-21T12:19:15-04:00,2026-09-21T12:21:07-04:00,false
+31,282,Front desk overflow,brightsmile-dental-queue,2026-09-22T14:55:53-04:00,2026-09-22T14:57:25-04:00,false
+32,289,Front desk overflow,brightsmile-dental-queue,2026-09-23T17:09:49-04:00,2026-09-23T17:11:42-04:00,false
+33,294,Front desk overflow,brightsmile-dental-queue,2026-09-23T15:52:32-04:00,2026-09-23T15:54:31-04:00,false
+34,307,Front desk overflow,brightsmile-dental-queue,2026-09-25T15:21:04-04:00,2026-09-25T15:21:51-04:00,false
+35,338,Front desk overflow,brightsmile-dental-queue,2026-09-30T11:44:49-04:00,,true
+36,355,Front desk overflow,brightsmile-dental-queue,2026-10-02T10:05:28-04:00,2026-10-02T10:08:18-04:00,false
+37,380,Front desk overflow,brightsmile-dental-queue,2026-10-07T14:23:01-04:00,2026-10-07T14:26:05-04:00,false
+38,390,Front desk overflow,brightsmile-dental-queue,2026-10-07T13:25:05-04:00,2026-10-07T13:25:28-04:00,false
+39,393,Front desk overflow,brightsmile-dental-queue,2026-10-08T09:18:43-04:00,2026-10-08T09:20:23-04:00,false
+40,420,Front desk overflow,brightsmile-dental-queue,2026-10-12T10:34:41-04:00,,true
+41,433,Front desk overflow,brightsmile-dental-queue,2026-10-15T11:35:05-04:00,2026-10-15T11:36:22-04:00,false
+42,440,Front desk overflow,brightsmile-dental-queue,2026-10-16T11:12:56-04:00,,true
+43,454,Front desk overflow,brightsmile-dental-queue,2026-10-19T12:59:41-04:00,,true
+44,474,Front desk overflow,brightsmile-dental-queue,2026-10-21T15:59:53-04:00,,true
+45,475,Front desk overflow,brightsmile-dental-queue,2026-10-22T10:59:41-04:00,2026-10-22T11:02:40-04:00,false
+46,490,Front desk overflow,brightsmile-dental-queue,2026-10-23T09:42:03-04:00,2026-10-23T09:43:37-04:00,false
+47,537,Front desk overflow,brightsmile-dental-queue,2026-10-30T10:09:41-04:00,,true
+48,538,Front desk overflow,brightsmile-dental-queue,2026-10-30T10:14:19-04:00,2026-10-30T10:16:46-04:00,false
+49,547,Front desk overflow,brightsmile-dental-queue,2026-11-02T16:11:14-05:00,2026-11-02T16:13:28-05:00,false
+50,548,Front desk overflow,brightsmile-dental-queue,2026-11-02T12:08:42-05:00,2026-11-02T12:09:41-05:00,false
+51,561,Front desk overflow,brightsmile-dental-queue,2026-11-03T14:21:55-05:00,2026-11-03T14:24:17-05:00,false
+52,563,Front desk overflow,brightsmile-dental-queue,2026-11-04T14:47:06-05:00,2026-11-04T14:50:12-05:00,false
+53,576,Front desk overflow,brightsmile-dental-queue,2026-11-05T16:34:09-05:00,2026-11-05T16:36:29-05:00,false
+54,590,Front desk overflow,brightsmile-dental-queue,2026-11-06T16:46:41-05:00,2026-11-06T16:48:25-05:00,false
+55,592,Front desk overflow,brightsmile-dental-queue,2026-11-06T09:26:11-05:00,2026-11-06T09:28:34-05:00,false
+56,594,Front desk overflow,brightsmile-dental-queue,2026-11-07T10:19:50-05:00,2026-11-07T10:21:58-05:00,false
+57,601,Front desk overflow,brightsmile-dental-queue,2026-11-09T08:56:10-05:00,2026-11-09T08:57:01-05:00,false
+58,639,Front desk overflow,brightsmile-dental-queue,2026-11-13T12:37:07-05:00,,true
+59,646,Front desk overflow,brightsmile-dental-queue,2026-11-16T09:17:29-05:00,2026-11-16T09:18:13-05:00,false
+60,647,Front desk overflow,brightsmile-dental-queue,2026-11-16T15:07:00-05:00,2026-11-16T15:10:09-05:00,false
+61,650,Front desk overflow,brightsmile-dental-queue,2026-11-16T12:24:02-05:00,2026-11-16T12:26:27-05:00,false
+62,655,Front desk overflow,brightsmile-dental-queue,2026-11-16T17:30:43-05:00,2026-11-16T17:32:09-05:00,false
+63,664,Front desk overflow,brightsmile-dental-queue,2026-11-18T16:20:00-05:00,2026-11-18T16:22:48-05:00,false
+64,671,Front desk overflow,brightsmile-dental-queue,2026-11-18T12:45:53-05:00,,true
+65,674,Front desk overflow,brightsmile-dental-queue,2026-11-18T10:38:54-05:00,2026-11-18T10:40:31-05:00,false
+66,681,Front desk overflow,brightsmile-dental-queue,2026-11-18T14:54:37-05:00,2026-11-18T14:55:12-05:00,false
+67,683,Front desk overflow,brightsmile-dental-queue,2026-11-18T08:07:54-05:00,2026-11-18T08:11:03-05:00,false
+68,693,Front desk overflow,brightsmile-dental-queue,2026-11-19T10:04:16-05:00,2026-11-19T10:06:46-05:00,false
+69,712,Front desk overflow,brightsmile-dental-queue,2026-11-23T16:19:55-05:00,2026-11-23T16:22:00-05:00,false
+70,748,Front desk overflow,brightsmile-dental-queue,2026-11-26T12:42:27-05:00,2026-11-26T12:45:35-05:00,false
+71,752,Front desk overflow,brightsmile-dental-queue,2026-11-26T14:45:21-05:00,2026-11-26T14:46:15-05:00,false
+72,766,Front desk overflow,brightsmile-dental-queue,2026-11-30T12:46:29-05:00,2026-11-30T12:47:10-05:00,false
+73,769,Front desk overflow,brightsmile-dental-queue,2026-11-30T17:38:45-05:00,2026-11-30T17:40:35-05:00,false
+74,775,Front desk overflow,brightsmile-dental-queue,2026-11-30T18:21:41-05:00,2026-11-30T18:23:57-05:00,false
+75,793,Dispatch,northwind-hvac-queue,2026-08-07T15:23:11-05:00,2026-08-07T15:24:56-05:00,false
+76,794,Dispatch,northwind-hvac-queue,2026-08-07T09:22:02-05:00,2026-08-07T09:23:40-05:00,false
+77,798,Dispatch,northwind-hvac-queue,2026-08-10T09:56:44-05:00,2026-08-10T09:58:51-05:00,false
+78,801,Dispatch,northwind-hvac-queue,2026-08-10T12:14:15-05:00,2026-08-10T12:15:02-05:00,false
+79,808,Dispatch,northwind-hvac-queue,2026-08-12T10:00:33-05:00,2026-08-12T10:01:16-05:00,false
+80,820,Dispatch,northwind-hvac-queue,2026-08-15T15:10:43-05:00,2026-08-15T15:11:17-05:00,false
+81,824,Dispatch,northwind-hvac-queue,2026-08-17T10:24:16-05:00,2026-08-17T10:24:54-05:00,false
+82,828,Dispatch,northwind-hvac-queue,2026-08-18T10:17:44-05:00,2026-08-18T10:19:12-05:00,false
+83,838,Dispatch,northwind-hvac-queue,2026-08-20T12:34:43-05:00,2026-08-20T12:37:33-05:00,false
+84,845,Dispatch,northwind-hvac-queue,2026-08-21T11:02:28-05:00,,true
+85,864,Dispatch,northwind-hvac-queue,2026-08-27T11:00:47-05:00,,true
+86,886,Dispatch,northwind-hvac-queue,2026-09-03T12:54:26-05:00,2026-09-03T12:56:27-05:00,false
+87,892,Dispatch,northwind-hvac-queue,2026-09-05T12:13:39-05:00,2026-09-05T12:15:21-05:00,false
+88,915,Dispatch,northwind-hvac-queue,2026-09-09T13:57:27-05:00,2026-09-09T13:59:21-05:00,false
+89,919,Dispatch,northwind-hvac-queue,2026-09-10T15:53:48-05:00,2026-09-10T15:55:05-05:00,false
+90,925,Dispatch,northwind-hvac-queue,2026-09-11T17:56:19-05:00,2026-09-11T17:57:30-05:00,false
+91,934,Dispatch,northwind-hvac-queue,2026-09-14T14:07:41-05:00,,true
+92,936,Dispatch,northwind-hvac-queue,2026-09-14T16:22:42-05:00,2026-09-14T16:24:22-05:00,false
+93,944,Dispatch,northwind-hvac-queue,2026-09-15T14:24:04-05:00,2026-09-15T14:25:08-05:00,false
+94,947,Dispatch,northwind-hvac-queue,2026-09-15T09:54:04-05:00,,true
+95,962,Dispatch,northwind-hvac-queue,2026-09-16T13:24:59-05:00,2026-09-16T13:26:11-05:00,false
+96,967,Dispatch,northwind-hvac-queue,2026-09-17T09:27:57-05:00,,true
+97,968,Dispatch,northwind-hvac-queue,2026-09-17T17:38:03-05:00,2026-09-17T17:39:47-05:00,false
+98,970,Dispatch,northwind-hvac-queue,2026-09-17T10:36:41-05:00,2026-09-17T10:38:39-05:00,false
+99,992,Dispatch,northwind-hvac-queue,2026-09-21T15:15:33-05:00,2026-09-21T15:18:37-05:00,false
+100,993,Dispatch,northwind-hvac-queue,2026-09-21T15:51:51-05:00,2026-09-21T15:54:42-05:00,false
+101,998,Dispatch,northwind-hvac-queue,2026-09-21T11:17:36-05:00,2026-09-21T11:19:06-05:00,false
+102,1003,Dispatch,northwind-hvac-queue,2026-09-22T10:47:48-05:00,2026-09-22T10:49:58-05:00,false
+103,1004,Dispatch,northwind-hvac-queue,2026-09-22T14:46:33-05:00,2026-09-22T14:47:15-05:00,false
+104,1011,Dispatch,northwind-hvac-queue,2026-09-22T09:53:31-05:00,2026-09-22T09:55:39-05:00,false
+105,1012,Dispatch,northwind-hvac-queue,2026-09-23T15:10:44-05:00,2026-09-23T15:12:14-05:00,false
+106,1017,Dispatch,northwind-hvac-queue,2026-09-23T10:37:37-05:00,,true
+107,1027,Dispatch,northwind-hvac-queue,2026-09-24T14:41:42-05:00,2026-09-24T14:44:07-05:00,false
+108,1036,Dispatch,northwind-hvac-queue,2026-09-25T11:10:03-05:00,,true
+109,1058,Dispatch,northwind-hvac-queue,2026-09-28T13:51:22-05:00,2026-09-28T13:52:37-05:00,false
+110,1066,Dispatch,northwind-hvac-queue,2026-09-29T11:10:00-05:00,2026-09-29T11:12:53-05:00,false
+111,1072,Dispatch,northwind-hvac-queue,2026-09-29T09:55:13-05:00,2026-09-29T09:57:16-05:00,false
+112,1073,Dispatch,northwind-hvac-queue,2026-09-29T10:11:33-05:00,2026-09-29T10:13:25-05:00,false
+113,1075,Dispatch,northwind-hvac-queue,2026-09-29T15:56:38-05:00,,true
+114,1093,Dispatch,northwind-hvac-queue,2026-10-01T10:38:19-05:00,2026-10-01T10:40:00-05:00,false
+115,1103,Dispatch,northwind-hvac-queue,2026-10-01T11:29:32-05:00,2026-10-01T11:30:37-05:00,false
+116,1106,Dispatch,northwind-hvac-queue,2026-10-02T10:54:00-05:00,2026-10-02T10:55:17-05:00,false
+117,1107,Dispatch,northwind-hvac-queue,2026-10-02T17:15:34-05:00,,true
+118,1119,Dispatch,northwind-hvac-queue,2026-10-05T16:04:35-05:00,2026-10-05T16:07:20-05:00,false
+119,1139,Dispatch,northwind-hvac-queue,2026-10-07T17:23:45-05:00,,true
+120,1147,Dispatch,northwind-hvac-queue,2026-10-08T09:04:52-05:00,2026-10-08T09:05:51-05:00,false
+121,1153,Dispatch,northwind-hvac-queue,2026-10-08T10:45:57-05:00,,true
+122,1155,Dispatch,northwind-hvac-queue,2026-10-08T15:28:54-05:00,2026-10-08T15:31:12-05:00,false
+123,1161,Dispatch,northwind-hvac-queue,2026-10-09T12:09:59-05:00,2026-10-09T12:10:34-05:00,false
+124,1170,Dispatch,northwind-hvac-queue,2026-10-09T09:16:05-05:00,2026-10-09T09:16:35-05:00,false
+125,1180,Dispatch,northwind-hvac-queue,2026-10-12T10:53:43-05:00,2026-10-12T10:54:18-05:00,false
+126,1183,Dispatch,northwind-hvac-queue,2026-10-12T11:52:32-05:00,,true
+127,1198,Dispatch,northwind-hvac-queue,2026-10-13T10:32:51-05:00,2026-10-13T10:35:54-05:00,false
+128,1214,Dispatch,northwind-hvac-queue,2026-10-14T15:20:32-05:00,2026-10-14T15:21:57-05:00,false
+129,1215,Dispatch,northwind-hvac-queue,2026-10-14T10:31:20-05:00,,true
+130,1238,Dispatch,northwind-hvac-queue,2026-10-17T10:19:50-05:00,2026-10-17T10:21:04-05:00,false
+131,1242,Dispatch,northwind-hvac-queue,2026-10-19T16:37:52-05:00,2026-10-19T16:38:21-05:00,false
+132,1250,Dispatch,northwind-hvac-queue,2026-10-19T09:47:43-05:00,2026-10-19T09:49:57-05:00,false
+133,1265,Dispatch,northwind-hvac-queue,2026-10-20T16:20:13-05:00,,true
+134,1278,Dispatch,northwind-hvac-queue,2026-10-22T08:33:40-05:00,,true
+135,1284,Dispatch,northwind-hvac-queue,2026-10-22T16:55:20-05:00,2026-10-22T16:56:06-05:00,false
+136,1302,Dispatch,northwind-hvac-queue,2026-10-24T13:31:41-05:00,,true
+137,1305,Dispatch,northwind-hvac-queue,2026-10-24T11:04:07-05:00,2026-10-24T11:05:40-05:00,false
+138,1307,Dispatch,northwind-hvac-queue,2026-10-24T17:48:36-05:00,2026-10-24T17:49:43-05:00,false
+139,1314,Dispatch,northwind-hvac-queue,2026-10-26T14:40:30-05:00,,true
+140,1321,Dispatch,northwind-hvac-queue,2026-10-27T13:33:22-05:00,2026-10-27T13:35:07-05:00,false
+141,1336,Dispatch,northwind-hvac-queue,2026-10-28T11:10:30-05:00,2026-10-28T11:13:36-05:00,false
+142,1361,Dispatch,northwind-hvac-queue,2026-10-30T14:07:10-05:00,2026-10-30T14:08:37-05:00,false
+143,1371,Dispatch,northwind-hvac-queue,2026-11-02T09:16:58-06:00,2026-11-02T09:17:39-06:00,false
+144,1390,Dispatch,northwind-hvac-queue,2026-11-04T15:23:48-06:00,,true
+145,1405,Dispatch,northwind-hvac-queue,2026-11-05T15:32:50-06:00,2026-11-05T15:34:57-06:00,false
+146,1420,Dispatch,northwind-hvac-queue,2026-11-06T11:19:06-06:00,2026-11-06T11:21:36-06:00,false
+147,1428,Dispatch,northwind-hvac-queue,2026-11-06T10:41:15-06:00,2026-11-06T10:41:46-06:00,false
+148,1446,Dispatch,northwind-hvac-queue,2026-11-09T16:40:27-06:00,2026-11-09T16:41:41-06:00,false
+149,1457,Dispatch,northwind-hvac-queue,2026-11-10T16:14:16-06:00,2026-11-10T16:17:15-06:00,false
+150,1465,Dispatch,northwind-hvac-queue,2026-11-11T17:34:53-06:00,2026-11-11T17:37:41-06:00,false
+151,1467,Dispatch,northwind-hvac-queue,2026-11-11T09:07:46-06:00,2026-11-11T09:10:40-06:00,false
+152,1478,Dispatch,northwind-hvac-queue,2026-11-12T12:42:39-06:00,2026-11-12T12:44:30-06:00,false
+153,1484,Dispatch,northwind-hvac-queue,2026-11-12T16:11:56-06:00,2026-11-12T16:12:53-06:00,false
+154,1509,Dispatch,northwind-hvac-queue,2026-11-17T11:03:41-06:00,2026-11-17T11:05:39-06:00,false
+155,1512,Dispatch,northwind-hvac-queue,2026-11-17T18:26:09-06:00,2026-11-17T18:28:17-06:00,false
+156,1513,Dispatch,northwind-hvac-queue,2026-11-17T13:08:46-06:00,2026-11-17T13:10:20-06:00,false
+157,1523,Dispatch,northwind-hvac-queue,2026-11-18T12:32:19-06:00,,true
+158,1524,Dispatch,northwind-hvac-queue,2026-11-19T17:33:08-06:00,2026-11-19T17:33:53-06:00,false
+159,1535,Dispatch,northwind-hvac-queue,2026-11-21T15:30:20-06:00,2026-11-21T15:31:51-06:00,false
+160,1539,Dispatch,northwind-hvac-queue,2026-11-23T09:01:51-06:00,2026-11-23T09:03:16-06:00,false
+161,1550,Dispatch,northwind-hvac-queue,2026-11-24T17:49:32-06:00,2026-11-24T17:52:19-06:00,false
+162,1564,Dispatch,northwind-hvac-queue,2026-11-27T16:32:11-06:00,2026-11-27T16:34:06-06:00,false
+163,1571,Dispatch,northwind-hvac-queue,2026-11-28T12:21:07-06:00,,true
+164,1581,Patient coordinator,luxe-aesthetics-queue,2026-08-01T15:42:12-07:00,,true
+165,1594,Patient coordinator,luxe-aesthetics-queue,2026-08-04T17:46:26-07:00,2026-08-04T17:48:42-07:00,false
+166,1617,Patient coordinator,luxe-aesthetics-queue,2026-08-06T13:45:06-07:00,2026-08-06T13:47:27-07:00,false
+167,1630,Patient coordinator,luxe-aesthetics-queue,2026-08-10T16:17:01-07:00,2026-08-10T16:19:51-07:00,false
+168,1638,Patient coordinator,luxe-aesthetics-queue,2026-08-10T11:19:14-07:00,2026-08-10T11:19:36-07:00,false
+169,1643,Patient coordinator,luxe-aesthetics-queue,2026-08-11T14:52:51-07:00,2026-08-11T14:53:38-07:00,false
+170,1650,Patient coordinator,luxe-aesthetics-queue,2026-08-12T11:32:36-07:00,2026-08-12T11:35:46-07:00,false
+171,1671,Patient coordinator,luxe-aesthetics-queue,2026-08-17T13:57:42-07:00,2026-08-17T13:58:47-07:00,false
+172,1694,Patient coordinator,luxe-aesthetics-queue,2026-08-20T10:56:46-07:00,2026-08-20T10:57:21-07:00,false
+173,1716,Patient coordinator,luxe-aesthetics-queue,2026-08-24T16:13:04-07:00,2026-08-24T16:15:16-07:00,false
+174,1721,Patient coordinator,luxe-aesthetics-queue,2026-08-25T09:24:33-07:00,,true
+175,1739,Patient coordinator,luxe-aesthetics-queue,2026-08-27T09:08:55-07:00,,true
+176,1757,Patient coordinator,luxe-aesthetics-queue,2026-08-28T17:31:54-07:00,2026-08-28T17:32:19-07:00,false
+177,1760,Patient coordinator,luxe-aesthetics-queue,2026-08-29T11:34:34-07:00,2026-08-29T11:35:41-07:00,false
+178,1790,Patient coordinator,luxe-aesthetics-queue,2026-09-02T18:10:21-07:00,2026-09-02T18:11:50-07:00,false
+179,1800,Patient coordinator,luxe-aesthetics-queue,2026-09-04T15:41:42-07:00,,true
+180,1815,Patient coordinator,luxe-aesthetics-queue,2026-09-07T08:04:28-07:00,2026-09-07T08:05:49-07:00,false
+181,1824,Patient coordinator,luxe-aesthetics-queue,2026-09-08T08:27:31-07:00,,true
+182,1832,Patient coordinator,luxe-aesthetics-queue,2026-09-09T15:52:00-07:00,,true
+183,1834,Patient coordinator,luxe-aesthetics-queue,2026-09-09T11:25:47-07:00,2026-09-09T11:26:23-07:00,false
+184,1856,Patient coordinator,luxe-aesthetics-queue,2026-09-11T15:09:23-07:00,2026-09-11T15:10:14-07:00,false
+185,1863,Patient coordinator,luxe-aesthetics-queue,2026-09-11T17:20:08-07:00,2026-09-11T17:20:55-07:00,false
+186,1879,Patient coordinator,luxe-aesthetics-queue,2026-09-14T12:31:39-07:00,2026-09-14T12:33:25-07:00,false
+187,1899,Patient coordinator,luxe-aesthetics-queue,2026-09-16T15:41:28-07:00,2026-09-16T15:42:06-07:00,false
+188,1913,Patient coordinator,luxe-aesthetics-queue,2026-09-18T15:04:16-07:00,2026-09-18T15:05:11-07:00,false
+189,1915,Patient coordinator,luxe-aesthetics-queue,2026-09-18T10:12:20-07:00,2026-09-18T10:14:42-07:00,false
+190,1930,Patient coordinator,luxe-aesthetics-queue,2026-09-21T13:00:57-07:00,2026-09-21T13:01:46-07:00,false
+191,1940,Patient coordinator,luxe-aesthetics-queue,2026-09-22T14:18:37-07:00,2026-09-22T14:20:05-07:00,false
+192,1944,Patient coordinator,luxe-aesthetics-queue,2026-09-22T10:36:00-07:00,2026-09-22T10:38:51-07:00,false
+193,1953,Patient coordinator,luxe-aesthetics-queue,2026-09-23T14:49:21-07:00,2026-09-23T14:50:37-07:00,false
+194,1965,Patient coordinator,luxe-aesthetics-queue,2026-09-24T15:33:34-07:00,2026-09-24T15:36:31-07:00,false
+195,1967,Patient coordinator,luxe-aesthetics-queue,2026-09-24T13:24:35-07:00,2026-09-24T13:25:01-07:00,false
+196,1969,Patient coordinator,luxe-aesthetics-queue,2026-09-24T14:03:24-07:00,,true
+197,2020,Patient coordinator,luxe-aesthetics-queue,2026-10-01T09:30:34-07:00,,true
+198,2024,Patient coordinator,luxe-aesthetics-queue,2026-10-01T10:12:04-07:00,2026-10-01T10:12:29-07:00,false
+199,2026,Patient coordinator,luxe-aesthetics-queue,2026-10-01T12:02:49-07:00,,true
+200,2038,Patient coordinator,luxe-aesthetics-queue,2026-10-02T10:26:42-07:00,,true
+201,2051,Patient coordinator,luxe-aesthetics-queue,2026-10-05T11:06:29-07:00,2026-10-05T11:09:08-07:00,false
+202,2052,Patient coordinator,luxe-aesthetics-queue,2026-10-05T12:45:45-07:00,,true
+203,2066,Patient coordinator,luxe-aesthetics-queue,2026-10-07T14:12:39-07:00,2026-10-07T14:15:49-07:00,false
+204,2067,Patient coordinator,luxe-aesthetics-queue,2026-10-07T17:18:20-07:00,,true
+205,2070,Patient coordinator,luxe-aesthetics-queue,2026-10-07T17:38:53-07:00,2026-10-07T17:41:01-07:00,false
+206,2075,Patient coordinator,luxe-aesthetics-queue,2026-10-08T11:10:22-07:00,2026-10-08T11:11:37-07:00,false
+207,2076,Patient coordinator,luxe-aesthetics-queue,2026-10-08T11:36:07-07:00,,true
+208,2081,Patient coordinator,luxe-aesthetics-queue,2026-10-08T11:51:27-07:00,,true
+209,2083,Patient coordinator,luxe-aesthetics-queue,2026-10-09T10:16:44-07:00,2026-10-09T10:17:15-07:00,false
+210,2089,Patient coordinator,luxe-aesthetics-queue,2026-10-09T12:31:07-07:00,2026-10-09T12:32:26-07:00,false
+211,2092,Patient coordinator,luxe-aesthetics-queue,2026-10-12T10:51:33-07:00,2026-10-12T10:52:39-07:00,false
+212,2096,Patient coordinator,luxe-aesthetics-queue,2026-10-12T12:55:31-07:00,2026-10-12T12:58:17-07:00,false
+213,2113,Patient coordinator,luxe-aesthetics-queue,2026-10-13T10:34:36-07:00,,true
+214,2115,Patient coordinator,luxe-aesthetics-queue,2026-10-14T13:45:45-07:00,2026-10-14T13:47:57-07:00,false
+215,2127,Patient coordinator,luxe-aesthetics-queue,2026-10-15T13:56:04-07:00,2026-10-15T13:57:20-07:00,false
+216,2156,Patient coordinator,luxe-aesthetics-queue,2026-10-20T12:40:05-07:00,2026-10-20T12:42:51-07:00,false
+217,2161,Patient coordinator,luxe-aesthetics-queue,2026-10-21T14:24:11-07:00,,true
+218,2174,Patient coordinator,luxe-aesthetics-queue,2026-10-22T11:53:43-07:00,2026-10-22T11:56:28-07:00,false
+219,2176,Patient coordinator,luxe-aesthetics-queue,2026-10-23T13:23:46-07:00,2026-10-23T13:25:18-07:00,false
+220,2178,Patient coordinator,luxe-aesthetics-queue,2026-10-23T09:24:08-07:00,2026-10-23T09:26:11-07:00,false
+221,2180,Patient coordinator,luxe-aesthetics-queue,2026-10-23T12:01:18-07:00,2026-10-23T12:04:06-07:00,false
+222,2186,Patient coordinator,luxe-aesthetics-queue,2026-10-23T17:51:09-07:00,,true
+223,2206,Patient coordinator,luxe-aesthetics-queue,2026-10-27T16:27:42-07:00,2026-10-27T16:30:08-07:00,false
+224,2208,Patient coordinator,luxe-aesthetics-queue,2026-10-27T09:02:42-07:00,2026-10-27T09:04:58-07:00,false
+225,2234,Patient coordinator,luxe-aesthetics-queue,2026-10-30T14:59:51-07:00,2026-10-30T15:02:58-07:00,false
+226,2235,Patient coordinator,luxe-aesthetics-queue,2026-10-30T13:43:03-07:00,,true
+227,2246,Patient coordinator,luxe-aesthetics-queue,2026-10-31T13:05:35-07:00,,true
+228,2249,Patient coordinator,luxe-aesthetics-queue,2026-11-02T11:15:27-08:00,,true
+229,2264,Patient coordinator,luxe-aesthetics-queue,2026-11-03T17:26:06-08:00,2026-11-03T17:29:03-08:00,false
+230,2277,Patient coordinator,luxe-aesthetics-queue,2026-11-04T12:32:13-08:00,2026-11-04T12:34:23-08:00,false
+231,2294,Patient coordinator,luxe-aesthetics-queue,2026-11-06T10:14:55-08:00,2026-11-06T10:17:26-08:00,false
+232,2303,Patient coordinator,luxe-aesthetics-queue,2026-11-09T11:22:32-08:00,,true
+233,2317,Patient coordinator,luxe-aesthetics-queue,2026-11-11T11:11:21-08:00,2026-11-11T11:14:21-08:00,false
+234,2320,Patient coordinator,luxe-aesthetics-queue,2026-11-11T13:06:03-08:00,2026-11-11T13:08:25-08:00,false
+235,2330,Patient coordinator,luxe-aesthetics-queue,2026-11-11T15:25:38-08:00,,true
+236,2334,Patient coordinator,luxe-aesthetics-queue,2026-11-12T09:03:57-08:00,2026-11-12T09:05:20-08:00,false
+237,2342,Patient coordinator,luxe-aesthetics-queue,2026-11-12T09:19:42-08:00,2026-11-12T09:20:30-08:00,false
+238,2354,Patient coordinator,luxe-aesthetics-queue,2026-11-14T10:12:42-08:00,,true
+239,2379,Patient coordinator,luxe-aesthetics-queue,2026-11-18T09:09:04-08:00,,true
+240,2381,Patient coordinator,luxe-aesthetics-queue,2026-11-18T09:39:13-08:00,,true
+241,2385,Patient coordinator,luxe-aesthetics-queue,2026-11-18T14:29:09-08:00,2026-11-18T14:30:49-08:00,false
+242,2387,Patient coordinator,luxe-aesthetics-queue,2026-11-18T14:03:08-08:00,2026-11-18T14:03:49-08:00,false
+243,2410,Patient coordinator,luxe-aesthetics-queue,2026-11-20T15:20:24-08:00,2026-11-20T15:20:44-08:00,false
+244,2416,Patient coordinator,luxe-aesthetics-queue,2026-11-20T15:38:43-08:00,2026-11-20T15:41:22-08:00,false
+245,2421,Patient coordinator,luxe-aesthetics-queue,2026-11-23T11:08:16-08:00,2026-11-23T11:08:41-08:00,false
+246,2424,Patient coordinator,luxe-aesthetics-queue,2026-11-23T14:42:59-08:00,,true
+247,2429,Patient coordinator,luxe-aesthetics-queue,2026-11-23T09:50:58-08:00,2026-11-23T09:54:03-08:00,false
+248,2440,Patient coordinator,luxe-aesthetics-queue,2026-11-25T10:13:27-08:00,2026-11-25T10:15:36-08:00,false
+249,2446,Patient coordinator,luxe-aesthetics-queue,2026-11-25T18:12:36-08:00,2026-11-25T18:15:43-08:00,false
+250,2450,Patient coordinator,luxe-aesthetics-queue,2026-11-25T13:41:19-08:00,2026-11-25T13:43:36-08:00,false
+251,2466,Patient coordinator,luxe-aesthetics-queue,2026-11-27T12:04:01-08:00,2026-11-27T12:06:15-08:00,false
+252,2467,Patient coordinator,luxe-aesthetics-queue,2026-11-27T10:41:51-08:00,2026-11-27T10:43:46-08:00,false
+253,2469,Patient coordinator,luxe-aesthetics-queue,2026-11-27T18:46:18-08:00,,true
+254,2472,Patient coordinator,luxe-aesthetics-queue,2026-11-27T11:09:02-08:00,2026-11-27T11:11:45-08:00,false
+255,2478,Patient coordinator,luxe-aesthetics-queue,2026-11-27T10:08:23-08:00,2026-11-27T10:11:26-08:00,false
+256,2494,Patient coordinator,luxe-aesthetics-queue,2026-11-30T09:30:27-08:00,2026-11-30T09:30:52-08:00,false
+257,2500,Patient coordinator,luxe-aesthetics-queue,2026-11-30T12:49:44-08:00,2026-11-30T12:50:16-08:00,false
+258,2527,Intake paralegal,harbor-legal-queue,2026-08-05T14:47:01-04:00,2026-08-05T14:49:14-04:00,false
+259,2529,Spanish line,harbor-legal-queue,2026-08-05T12:28:28-04:00,2026-08-05T12:28:50-04:00,false
+260,2530,Intake paralegal,harbor-legal-queue,2026-08-06T14:43:28-04:00,2026-08-06T14:44:34-04:00,false
+261,2535,Spanish line,harbor-legal-queue,2026-08-06T13:11:00-04:00,,true
+262,2537,Spanish line,harbor-legal-queue,2026-08-07T13:08:37-04:00,,true
+263,2540,Spanish line,harbor-legal-queue,2026-08-07T11:30:28-04:00,2026-08-07T11:31:36-04:00,false
+264,2550,Intake paralegal,harbor-legal-queue,2026-08-11T11:03:11-04:00,,true
+265,2568,Intake paralegal,harbor-legal-queue,2026-08-13T11:57:06-04:00,2026-08-13T11:58:54-04:00,false
+266,2578,Intake paralegal,harbor-legal-queue,2026-08-13T11:35:34-04:00,2026-08-13T11:37:25-04:00,false
+267,2581,Spanish line,harbor-legal-queue,2026-08-14T11:07:39-04:00,2026-08-14T11:08:05-04:00,false
+268,2585,Intake paralegal,harbor-legal-queue,2026-08-14T09:28:20-04:00,2026-08-14T09:30:11-04:00,false
+269,2598,Spanish line,harbor-legal-queue,2026-08-18T09:33:02-04:00,2026-08-18T09:35:20-04:00,false
+270,2611,Intake paralegal,harbor-legal-queue,2026-08-19T11:41:52-04:00,,true
+271,2615,Intake paralegal,harbor-legal-queue,2026-08-19T09:11:44-04:00,2026-08-19T09:12:56-04:00,false
+272,2618,Intake paralegal,harbor-legal-queue,2026-08-20T11:31:57-04:00,,true
+273,2623,Intake paralegal,harbor-legal-queue,2026-08-20T10:11:17-04:00,,true
+274,2628,Intake paralegal,harbor-legal-queue,2026-08-21T14:13:54-04:00,,true
+275,2638,Spanish line,harbor-legal-queue,2026-08-24T12:04:02-04:00,,true
+276,2644,Intake paralegal,harbor-legal-queue,2026-08-25T08:30:35-04:00,2026-08-25T08:31:40-04:00,false
+277,2664,Spanish line,harbor-legal-queue,2026-08-28T10:51:08-04:00,2026-08-28T10:52:44-04:00,false
+278,2665,Intake paralegal,harbor-legal-queue,2026-08-28T15:34:37-04:00,,true
+279,2668,Intake paralegal,harbor-legal-queue,2026-08-31T16:36:08-04:00,2026-08-31T16:37:56-04:00,false
+280,2673,Spanish line,harbor-legal-queue,2026-09-01T13:18:28-04:00,2026-09-01T13:20:16-04:00,false
+281,2675,Spanish line,harbor-legal-queue,2026-09-01T15:23:24-04:00,2026-09-01T15:23:44-04:00,false
+282,2711,Spanish line,harbor-legal-queue,2026-09-07T09:09:21-04:00,2026-09-07T09:09:42-04:00,false
+283,2716,Spanish line,harbor-legal-queue,2026-09-08T11:26:41-04:00,2026-09-08T11:28:49-04:00,false
+284,2718,Spanish line,harbor-legal-queue,2026-09-08T15:43:51-04:00,2026-09-08T15:44:27-04:00,false
+285,2738,Spanish line,harbor-legal-queue,2026-09-14T13:16:53-04:00,2026-09-14T13:19:20-04:00,false
+286,2747,Spanish line,harbor-legal-queue,2026-09-15T10:41:59-04:00,,true
+287,2752,Spanish line,harbor-legal-queue,2026-09-15T12:43:30-04:00,2026-09-15T12:45:50-04:00,false
+288,2768,Intake paralegal,harbor-legal-queue,2026-09-18T13:49:02-04:00,2026-09-18T13:52:00-04:00,false
+289,2772,Intake paralegal,harbor-legal-queue,2026-09-18T14:59:05-04:00,2026-09-18T15:00:15-04:00,false
+290,2774,Intake paralegal,harbor-legal-queue,2026-09-18T16:52:14-04:00,2026-09-18T16:53:39-04:00,false
+291,2784,Intake paralegal,harbor-legal-queue,2026-09-21T10:29:48-04:00,2026-09-21T10:30:45-04:00,false
+292,2785,Intake paralegal,harbor-legal-queue,2026-09-21T17:46:41-04:00,2026-09-21T17:47:05-04:00,false
+293,2794,Intake paralegal,harbor-legal-queue,2026-09-22T08:09:15-04:00,2026-09-22T08:11:11-04:00,false
+294,2804,Intake paralegal,harbor-legal-queue,2026-09-23T16:21:51-04:00,2026-09-23T16:24:04-04:00,false
+295,2807,Intake paralegal,harbor-legal-queue,2026-09-23T11:23:27-04:00,2026-09-23T11:24:54-04:00,false
+296,2815,Spanish line,harbor-legal-queue,2026-09-25T12:09:34-04:00,2026-09-25T12:10:58-04:00,false
+297,2818,Spanish line,harbor-legal-queue,2026-09-25T12:59:46-04:00,2026-09-25T13:01:57-04:00,false
+298,2823,Intake paralegal,harbor-legal-queue,2026-09-28T13:36:57-04:00,2026-09-28T13:39:09-04:00,false
+299,2857,Spanish line,harbor-legal-queue,2026-10-02T10:19:49-04:00,2026-10-02T10:22:56-04:00,false
+300,2858,Spanish line,harbor-legal-queue,2026-10-02T12:59:06-04:00,2026-10-02T12:59:50-04:00,false
+301,2867,Spanish line,harbor-legal-queue,2026-10-06T15:58:17-04:00,2026-10-06T15:59:21-04:00,false
+302,2875,Intake paralegal,harbor-legal-queue,2026-10-07T17:58:49-04:00,2026-10-07T18:01:17-04:00,false
+303,2876,Intake paralegal,harbor-legal-queue,2026-10-07T14:35:59-04:00,2026-10-07T14:37:42-04:00,false
+304,2877,Intake paralegal,harbor-legal-queue,2026-10-07T12:18:31-04:00,,true
+305,2883,Spanish line,harbor-legal-queue,2026-10-07T13:16:44-04:00,2026-10-07T13:18:24-04:00,false
+306,2885,Spanish line,harbor-legal-queue,2026-10-07T11:07:14-04:00,2026-10-07T11:09:38-04:00,false
+307,2923,Spanish line,harbor-legal-queue,2026-10-14T14:50:10-04:00,2026-10-14T14:50:32-04:00,false
+308,2928,Spanish line,harbor-legal-queue,2026-10-14T14:11:20-04:00,2026-10-14T14:13:38-04:00,false
+309,2929,Spanish line,harbor-legal-queue,2026-10-14T14:05:16-04:00,,true
+310,2952,Spanish line,harbor-legal-queue,2026-10-16T13:13:09-04:00,2026-10-16T13:13:47-04:00,false
+311,2956,Intake paralegal,harbor-legal-queue,2026-10-19T11:03:54-04:00,2026-10-19T11:06:33-04:00,false
+312,2977,Intake paralegal,harbor-legal-queue,2026-10-21T09:52:24-04:00,2026-10-21T09:53:19-04:00,false
+313,2979,Intake paralegal,harbor-legal-queue,2026-10-21T16:19:00-04:00,2026-10-21T16:20:56-04:00,false
+314,2988,Intake paralegal,harbor-legal-queue,2026-10-22T17:25:46-04:00,2026-10-22T17:26:06-04:00,false
+315,2990,Intake paralegal,harbor-legal-queue,2026-10-22T17:32:03-04:00,2026-10-22T17:33:54-04:00,false
+316,2995,Spanish line,harbor-legal-queue,2026-10-23T12:36:07-04:00,2026-10-23T12:38:49-04:00,false
+317,3003,Intake paralegal,harbor-legal-queue,2026-10-23T09:18:48-04:00,2026-10-23T09:20:59-04:00,false
+318,3010,Intake paralegal,harbor-legal-queue,2026-10-26T13:52:53-04:00,2026-10-26T13:55:10-04:00,false
+319,3016,Intake paralegal,harbor-legal-queue,2026-10-27T11:43:41-04:00,2026-10-27T11:44:35-04:00,false
+320,3023,Spanish line,harbor-legal-queue,2026-10-27T15:08:28-04:00,2026-10-27T15:10:07-04:00,false
+321,3024,Intake paralegal,harbor-legal-queue,2026-10-27T10:55:32-04:00,,true
+322,3027,Intake paralegal,harbor-legal-queue,2026-10-28T16:47:18-04:00,,true
+323,3036,Spanish line,harbor-legal-queue,2026-10-28T11:19:07-04:00,2026-10-28T11:19:44-04:00,false
+324,3042,Intake paralegal,harbor-legal-queue,2026-10-29T16:24:35-04:00,,true
+325,3046,Spanish line,harbor-legal-queue,2026-10-29T08:47:41-04:00,2026-10-29T08:48:06-04:00,false
+326,3062,Intake paralegal,harbor-legal-queue,2026-11-03T10:07:55-05:00,2026-11-03T10:10:18-05:00,false
+327,3066,Intake paralegal,harbor-legal-queue,2026-11-04T17:27:35-05:00,2026-11-04T17:29:54-05:00,false
+328,3071,Spanish line,harbor-legal-queue,2026-11-04T15:14:42-05:00,2026-11-04T15:15:59-05:00,false
+329,3073,Spanish line,harbor-legal-queue,2026-11-04T11:06:57-05:00,2026-11-04T11:10:04-05:00,false
+330,3082,Spanish line,harbor-legal-queue,2026-11-05T11:10:25-05:00,2026-11-05T11:12:21-05:00,false
+331,3083,Spanish line,harbor-legal-queue,2026-11-05T14:21:59-05:00,2026-11-05T14:22:31-05:00,false
+332,3086,Spanish line,harbor-legal-queue,2026-11-05T12:10:52-05:00,2026-11-05T12:13:03-05:00,false
+333,3090,Spanish line,harbor-legal-queue,2026-11-06T16:26:41-05:00,2026-11-06T16:29:28-05:00,false
+334,3098,Intake paralegal,harbor-legal-queue,2026-11-09T11:33:18-05:00,2026-11-09T11:34:44-05:00,false
+335,3099,Intake paralegal,harbor-legal-queue,2026-11-09T16:47:12-05:00,,true
+336,3108,Intake paralegal,harbor-legal-queue,2026-11-10T16:38:47-05:00,2026-11-10T16:40:45-05:00,false
+337,3111,Spanish line,harbor-legal-queue,2026-11-11T11:39:40-05:00,,true
+338,3121,Spanish line,harbor-legal-queue,2026-11-12T10:56:56-05:00,2026-11-12T10:59:46-05:00,false
+339,3123,Intake paralegal,harbor-legal-queue,2026-11-12T17:05:57-05:00,2026-11-12T17:07:29-05:00,false
+340,3126,Spanish line,harbor-legal-queue,2026-11-13T10:51:43-05:00,2026-11-13T10:53:33-05:00,false
+341,3134,Intake paralegal,harbor-legal-queue,2026-11-16T12:08:56-05:00,2026-11-16T12:10:02-05:00,false
+342,3136,Intake paralegal,harbor-legal-queue,2026-11-16T11:07:23-05:00,2026-11-16T11:07:49-05:00,false
+343,3140,Intake paralegal,harbor-legal-queue,2026-11-17T08:43:06-05:00,2026-11-17T08:45:32-05:00,false
+344,3143,Intake paralegal,harbor-legal-queue,2026-11-17T15:54:24-05:00,2026-11-17T15:57:03-05:00,false
+345,3153,Intake paralegal,harbor-legal-queue,2026-11-17T13:40:39-05:00,2026-11-17T13:42:36-05:00,false
+346,3166,Intake paralegal,harbor-legal-queue,2026-11-19T16:11:35-05:00,2026-11-19T16:14:03-05:00,false
+347,3184,Intake paralegal,harbor-legal-queue,2026-11-23T11:49:44-05:00,2026-11-23T11:51:10-05:00,false
+348,3201,Intake paralegal,harbor-legal-queue,2026-11-25T14:44:06-05:00,2026-11-25T14:45:13-05:00,false
+349,3204,Spanish line,harbor-legal-queue,2026-11-25T09:15:21-05:00,2026-11-25T09:17:58-05:00,false
+350,3205,Spanish line,harbor-legal-queue,2026-11-25T13:09:13-05:00,2026-11-25T13:10:45-05:00,false
+351,3226,Intake paralegal,harbor-legal-queue,2026-11-27T10:01:09-05:00,,true
+352,3232,Spanish line,harbor-legal-queue,2026-11-30T11:24:23-05:00,2026-11-30T11:24:59-05:00,false
+353,3235,Intake paralegal,harbor-legal-queue,2026-11-30T16:18:29-05:00,,true
+354,3248,Closer queue,solaris-solar-queue,2026-08-03T11:50:45-07:00,2026-08-03T11:53:25-07:00,false
+355,3255,Closer queue,solaris-solar-queue,2026-08-04T09:35:37-07:00,,true
+356,3271,Closer queue,solaris-solar-queue,2026-08-10T14:22:34-07:00,2026-08-10T14:25:20-07:00,false
+357,3285,Closer queue,solaris-solar-queue,2026-08-12T10:00:30-07:00,,true
+358,3316,Closer queue,solaris-solar-queue,2026-08-17T16:29:12-07:00,2026-08-17T16:29:41-07:00,false
+359,3339,Closer queue,solaris-solar-queue,2026-08-20T18:47:17-07:00,2026-08-20T18:49:32-07:00,false
+360,3341,Closer queue,solaris-solar-queue,2026-08-21T09:36:19-07:00,2026-08-21T09:38:25-07:00,false
+361,3370,Closer queue,solaris-solar-queue,2026-08-27T10:52:50-07:00,2026-08-27T10:55:07-07:00,false
+362,3383,Closer queue,solaris-solar-queue,2026-08-31T14:35:25-07:00,2026-08-31T14:37:37-07:00,false
+363,3396,Closer queue,solaris-solar-queue,2026-09-01T11:40:32-07:00,,true
+364,3400,Closer queue,solaris-solar-queue,2026-09-01T13:44:21-07:00,2026-09-01T13:44:46-07:00,false
+365,3404,Closer queue,solaris-solar-queue,2026-09-01T11:46:31-07:00,2026-09-01T11:49:19-07:00,false
+366,3409,Closer queue,solaris-solar-queue,2026-09-01T09:35:50-07:00,,true
+367,3417,Closer queue,solaris-solar-queue,2026-09-02T10:49:29-07:00,2026-09-02T10:50:59-07:00,false
+368,3422,Closer queue,solaris-solar-queue,2026-09-03T14:48:47-07:00,2026-09-03T14:50:46-07:00,false
+369,3429,Closer queue,solaris-solar-queue,2026-09-04T10:18:32-07:00,2026-09-04T10:21:35-07:00,false
+370,3472,Closer queue,solaris-solar-queue,2026-09-14T13:37:11-07:00,2026-09-14T13:38:48-07:00,false
+371,3481,Closer queue,solaris-solar-queue,2026-09-16T11:37:00-07:00,2026-09-16T11:39:39-07:00,false
+372,3482,Closer queue,solaris-solar-queue,2026-09-16T09:20:18-07:00,,true
+373,3491,Closer queue,solaris-solar-queue,2026-09-17T10:34:37-07:00,2026-09-17T10:36:58-07:00,false
+374,3496,Closer queue,solaris-solar-queue,2026-09-17T10:12:41-07:00,2026-09-17T10:15:24-07:00,false
+375,3499,Closer queue,solaris-solar-queue,2026-09-18T18:21:53-07:00,2026-09-18T18:22:15-07:00,false
+376,3506,Closer queue,solaris-solar-queue,2026-09-21T15:25:16-07:00,2026-09-21T15:25:51-07:00,false
+377,3514,Closer queue,solaris-solar-queue,2026-09-23T14:18:59-07:00,2026-09-23T14:20:48-07:00,false
+378,3519,Closer queue,solaris-solar-queue,2026-09-23T11:05:16-07:00,2026-09-23T11:06:07-07:00,false
+379,3530,Closer queue,solaris-solar-queue,2026-09-25T14:11:14-07:00,,true
+380,3535,Closer queue,solaris-solar-queue,2026-09-28T11:13:53-07:00,2026-09-28T11:14:55-07:00,false
+381,3536,Closer queue,solaris-solar-queue,2026-09-28T16:44:48-07:00,,true
+382,3560,Closer queue,solaris-solar-queue,2026-09-30T17:09:51-07:00,2026-09-30T17:10:48-07:00,false
+383,3566,Closer queue,solaris-solar-queue,2026-10-01T10:26:07-07:00,2026-10-01T10:27:23-07:00,false
+384,3581,Closer queue,solaris-solar-queue,2026-10-05T10:16:57-07:00,2026-10-05T10:17:24-07:00,false
+385,3583,Closer queue,solaris-solar-queue,2026-10-05T09:47:56-07:00,,true
+386,3587,Closer queue,solaris-solar-queue,2026-10-05T17:41:13-07:00,2026-10-05T17:44:14-07:00,false
+387,3601,Closer queue,solaris-solar-queue,2026-10-06T18:40:46-07:00,,true
+388,3607,Closer queue,solaris-solar-queue,2026-10-07T11:12:19-07:00,2026-10-07T11:13:14-07:00,false
+389,3646,Closer queue,solaris-solar-queue,2026-10-13T11:04:47-07:00,,true
+390,3651,Closer queue,solaris-solar-queue,2026-10-14T12:10:32-07:00,2026-10-14T12:12:20-07:00,false
+391,3670,Closer queue,solaris-solar-queue,2026-10-19T12:40:34-07:00,,true
+392,3708,Closer queue,solaris-solar-queue,2026-10-22T17:05:34-07:00,,true
+393,3719,Closer queue,solaris-solar-queue,2026-10-23T10:51:54-07:00,,true
+394,3721,Closer queue,solaris-solar-queue,2026-10-26T15:29:59-07:00,2026-10-26T15:33:08-07:00,false
+395,3738,Closer queue,solaris-solar-queue,2026-10-28T13:34:15-07:00,2026-10-28T13:36:10-07:00,false
+396,3747,Closer queue,solaris-solar-queue,2026-10-29T11:17:19-07:00,,true
+397,3751,Closer queue,solaris-solar-queue,2026-10-29T10:19:54-07:00,,true
+398,3793,Closer queue,solaris-solar-queue,2026-11-06T14:05:51-07:00,2026-11-06T14:07:22-07:00,false
+399,3807,Closer queue,solaris-solar-queue,2026-11-10T11:18:14-07:00,,true
+400,3871,Closer queue,solaris-solar-queue,2026-11-18T14:52:26-07:00,2026-11-18T14:54:52-07:00,false
+401,3872,Closer queue,solaris-solar-queue,2026-11-19T16:37:49-07:00,2026-11-19T16:39:22-07:00,false
+402,3879,Closer queue,solaris-solar-queue,2026-11-19T11:37:52-07:00,,true
+403,3908,Closer queue,solaris-solar-queue,2026-11-25T17:13:43-07:00,,true
+404,3917,Closer queue,solaris-solar-queue,2026-11-26T10:24:17-07:00,,true
+405,3918,Closer queue,solaris-solar-queue,2026-11-26T12:10:50-07:00,2026-11-26T12:11:16-07:00,false
+406,3936,Closer queue,solaris-solar-queue,2026-11-27T12:35:06-07:00,2026-11-27T12:37:37-07:00,false
+407,3939,Closer queue,solaris-solar-queue,2026-11-27T08:18:49-07:00,2026-11-27T08:21:30-07:00,false
+408,3945,Closer queue,solaris-solar-queue,2026-11-30T10:52:49-07:00,,true
+409,3948,Member services,peakfit-gyms-queue,2026-08-01T11:49:32+01:00,,true
+410,3954,Member services,peakfit-gyms-queue,2026-08-03T16:17:56+01:00,,true
+411,3957,Member services,peakfit-gyms-queue,2026-08-04T15:07:39+01:00,,true
+412,3982,Member services,peakfit-gyms-queue,2026-08-10T16:16:41+01:00,2026-08-10T16:19:32+01:00,false
+413,4002,Member services,peakfit-gyms-queue,2026-08-13T10:46:38+01:00,,true
+414,4010,Member services,peakfit-gyms-queue,2026-08-15T09:19:43+01:00,2026-08-15T09:21:32+01:00,false
+415,4020,Member services,peakfit-gyms-queue,2026-08-19T09:02:26+01:00,2026-08-19T09:05:31+01:00,false
+416,4029,Member services,peakfit-gyms-queue,2026-08-20T11:50:21+01:00,2026-08-20T11:52:37+01:00,false
+417,4069,Member services,peakfit-gyms-queue,2026-08-29T08:35:19+01:00,2026-08-29T08:37:17+01:00,false
+418,4075,Member services,peakfit-gyms-queue,2026-09-01T10:47:29+01:00,,true
+419,4085,Member services,peakfit-gyms-queue,2026-09-02T17:33:39+01:00,2026-09-02T17:35:17+01:00,false
+420,4093,Member services,peakfit-gyms-queue,2026-09-04T14:12:21+01:00,2026-09-04T14:15:03+01:00,false
+421,4097,Member services,peakfit-gyms-queue,2026-09-05T14:50:01+01:00,,true
+422,4109,Member services,peakfit-gyms-queue,2026-09-07T15:18:09+01:00,2026-09-07T15:18:30+01:00,false
+423,4111,Member services,peakfit-gyms-queue,2026-09-08T09:24:30+01:00,,true
+424,4114,Member services,peakfit-gyms-queue,2026-09-09T11:59:25+01:00,2026-09-09T12:00:32+01:00,false
+425,4117,Member services,peakfit-gyms-queue,2026-09-09T16:51:39+01:00,,true
+426,4125,Member services,peakfit-gyms-queue,2026-09-11T11:54:37+01:00,2026-09-11T11:56:57+01:00,false
+427,4128,Member services,peakfit-gyms-queue,2026-09-12T11:52:46+01:00,2026-09-12T11:54:38+01:00,false
+428,4129,Member services,peakfit-gyms-queue,2026-09-12T13:40:09+01:00,,true
+429,4132,Member services,peakfit-gyms-queue,2026-09-14T11:32:43+01:00,2026-09-14T11:35:13+01:00,false
+430,4133,Member services,peakfit-gyms-queue,2026-09-14T17:50:13+01:00,2026-09-14T17:50:46+01:00,false
+431,4135,Member services,peakfit-gyms-queue,2026-09-15T14:08:48+01:00,2026-09-15T14:09:21+01:00,false
+432,4136,Member services,peakfit-gyms-queue,2026-09-15T10:34:34+01:00,2026-09-15T10:35:07+01:00,false
+433,4139,Member services,peakfit-gyms-queue,2026-09-16T11:31:48+01:00,2026-09-16T11:34:56+01:00,false
+434,4143,Member services,peakfit-gyms-queue,2026-09-17T15:29:15+01:00,2026-09-17T15:30:31+01:00,false
+435,4150,Member services,peakfit-gyms-queue,2026-09-18T14:32:56+01:00,2026-09-18T14:34:49+01:00,false
+436,4174,Member services,peakfit-gyms-queue,2026-09-23T09:52:33+01:00,2026-09-23T09:54:42+01:00,false
+437,4179,Member services,peakfit-gyms-queue,2026-09-24T10:56:38+01:00,2026-09-24T10:58:38+01:00,false
+438,4189,Member services,peakfit-gyms-queue,2026-09-26T09:21:21+01:00,2026-09-26T09:22:54+01:00,false
+439,4190,Member services,peakfit-gyms-queue,2026-09-28T08:02:03+01:00,,true
+440,4192,Member services,peakfit-gyms-queue,2026-09-28T12:00:44+01:00,,true
+441,4231,Member services,peakfit-gyms-queue,2026-10-06T10:51:41+01:00,2026-10-06T10:53:52+01:00,false
+442,4235,Member services,peakfit-gyms-queue,2026-10-06T16:45:41+01:00,,true
+443,4240,Member services,peakfit-gyms-queue,2026-10-07T12:42:26+01:00,2026-10-07T12:45:22+01:00,false
+444,4245,Member services,peakfit-gyms-queue,2026-10-08T11:15:24+01:00,,true
+445,4256,Member services,peakfit-gyms-queue,2026-10-10T10:12:53+01:00,,true
+446,4258,Member services,peakfit-gyms-queue,2026-10-12T08:07:22+01:00,2026-10-12T08:09:45+01:00,false
+447,4264,Member services,peakfit-gyms-queue,2026-10-13T13:09:50+01:00,,true
+448,4272,Member services,peakfit-gyms-queue,2026-10-14T13:36:22+01:00,,true
+449,4291,Member services,peakfit-gyms-queue,2026-10-20T12:15:43+01:00,,true
+450,4293,Member services,peakfit-gyms-queue,2026-10-20T11:55:35+01:00,2026-10-20T11:56:29+01:00,false
+451,4298,Member services,peakfit-gyms-queue,2026-10-21T18:06:55+01:00,2026-10-21T18:08:20+01:00,false
+452,4307,Member services,peakfit-gyms-queue,2026-10-22T16:22:18+01:00,2026-10-22T16:24:13+01:00,false
+453,4317,Member services,peakfit-gyms-queue,2026-10-26T10:50:02+00:00,2026-10-26T10:52:01+00:00,false
+454,4329,Member services,peakfit-gyms-queue,2026-10-27T15:33:39+00:00,2026-10-27T15:34:28+00:00,false
+455,4332,Member services,peakfit-gyms-queue,2026-10-28T11:57:55+00:00,,true
+456,4342,Member services,peakfit-gyms-queue,2026-10-29T11:12:13+00:00,2026-10-29T11:14:21+00:00,false
+457,4343,Member services,peakfit-gyms-queue,2026-10-29T08:32:10+00:00,2026-10-29T08:34:09+00:00,false
+458,4346,Member services,peakfit-gyms-queue,2026-10-30T10:36:32+00:00,2026-10-30T10:38:55+00:00,false
+459,4351,Member services,peakfit-gyms-queue,2026-10-30T10:49:30+00:00,2026-10-30T10:49:52+00:00,false
+460,4364,Member services,peakfit-gyms-queue,2026-11-04T10:00:50+00:00,2026-11-04T10:02:45+00:00,false
+461,4375,Member services,peakfit-gyms-queue,2026-11-05T10:03:43+00:00,,true
+462,4381,Member services,peakfit-gyms-queue,2026-11-07T14:14:50+00:00,,true
+463,4385,Member services,peakfit-gyms-queue,2026-11-09T09:12:31+00:00,2026-11-09T09:12:56+00:00,false
+464,4400,Member services,peakfit-gyms-queue,2026-11-11T16:11:16+00:00,2026-11-11T16:11:55+00:00,false
+465,4404,Member services,peakfit-gyms-queue,2026-11-11T11:00:09+00:00,,true
+466,4415,Member services,peakfit-gyms-queue,2026-11-16T11:17:30+00:00,2026-11-16T11:20:06+00:00,false
+467,4427,Member services,peakfit-gyms-queue,2026-11-18T18:08:33+00:00,,true
+468,4456,Member services,peakfit-gyms-queue,2026-11-23T09:45:49+00:00,2026-11-23T09:48:45+00:00,false
+469,4462,Member services,peakfit-gyms-queue,2026-11-24T12:51:43+00:00,2026-11-24T12:54:43+00:00,false
+470,4464,Member services,peakfit-gyms-queue,2026-11-24T12:09:24+00:00,,true
+471,4501,Member services,peakfit-gyms-queue,2026-11-30T11:32:39+00:00,2026-11-30T11:34:26+00:00,false

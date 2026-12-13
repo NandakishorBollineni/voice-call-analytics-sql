@@ -1,0 +1,7 @@
+client_id,slug,name,industry,country_code,timezone,contract_start,contract_end,monthly_retainer_usd
+1,brightsmile-dental,BrightSmile Dental Group,dental,US,America/New_York,2026-05-01,,2500.00
+2,northwind-hvac,Northwind Home Services,home_services,US,America/Chicago,2026-06-01,,1800.00
+3,luxe-aesthetics,Luxe Aesthetics Clinic,med_spa,US,America/Los_Angeles,2026-04-15,,3200.00
+4,harbor-legal,Harbor Legal Intake,legal,US,America/New_York,2026-03-01,,4000.00
+5,solaris-solar,Solaris Solar,solar,US,America/Phoenix,2026-07-01,,2200.00
+6,peakfit-gyms,PeakFit Gyms,fitness,GB,Europe/London,2026-06-15,,1500.00
