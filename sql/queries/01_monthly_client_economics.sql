@@ -5,7 +5,7 @@
 WITH monthly AS (
     SELECT c.client_id,
            cl.name                                AS client_name,
-           date_trunc('month', c.started_at)::date AS month,
+           date_trunc('month', c.started_at AT TIME ZONE cl.timezone)::date AS month,
            count(*)                               AS calls,
            sum(c.duration_seconds) / 60.0         AS call_minutes,
            sum(c.total_cost_usd)                  AS cost_usd,
@@ -14,7 +14,7 @@ WITH monthly AS (
     JOIN clients cl           ON cl.client_id = c.client_id
     LEFT JOIN call_outcomes o ON o.call_id = c.call_id
     WHERE c.status = 'completed'
-    GROUP BY c.client_id, cl.name, date_trunc('month', c.started_at)
+    GROUP BY c.client_id, cl.name, date_trunc('month', c.started_at AT TIME ZONE cl.timezone)
 )
 SELECT client_name,
        month,

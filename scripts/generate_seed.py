@@ -178,14 +178,36 @@ CLIENTS = [
     },
 ]
 
-INTENT_BY_OUTCOME = {
-    "booked": [("book_appointment", 0.75), ("reschedule_appointment", 0.15), ("service_available", 0.10)],
-    "resolved": [("hours_and_location", 0.35), ("pricing_question", 0.25), ("insurance_coverage", 0.20),
-                 ("service_available", 0.20)],
-    "transferred": [("speak_to_human", 0.55), ("emergency", 0.25), ("billing_dispute", 0.20)],
-    "not_interested": [("pricing_question", 0.55), ("speak_to_human", 0.15), ("service_available", 0.30)],
-    "callback_requested": [("reschedule_appointment", 0.45), ("hours_and_location", 0.55)],
-    "no_answer": [("speak_to_human", 1.0)],
+# What callers ring about. Chosen first, independently of the outcome, so the
+# intent -> outcome funnel in query 08 is a real measurement and not a
+# restatement of how the data was generated.
+INTENT_MIX = {
+    "book_appointment": 0.30,
+    "reschedule_appointment": 0.08,
+    "cancel_appointment": 0.05,
+    "pricing_question": 0.15,
+    "service_available": 0.10,
+    "insurance_coverage": 0.06,
+    "billing_dispute": 0.04,
+    "emergency": 0.05,
+    "speak_to_human": 0.12,
+    "hours_and_location": 0.05,
+}
+
+# Given the intent, what happens. A caller who rings to book usually books; a
+# caller asking a price question usually does not. Agent-version and campaign
+# effects scale the "booked" weight and push the difference into "resolved".
+OUTCOME_BY_INTENT = {
+    "book_appointment":       {"booked": 0.72, "resolved": 0.16, "not_interested": 0.07, "callback_requested": 0.05},
+    "reschedule_appointment": {"booked": 0.60, "resolved": 0.30, "transferred": 0.10},
+    "cancel_appointment":     {"resolved": 0.85, "transferred": 0.15},
+    "pricing_question":       {"booked": 0.20, "resolved": 0.45, "not_interested": 0.30, "callback_requested": 0.05},
+    "service_available":      {"booked": 0.35, "resolved": 0.45, "transferred": 0.10, "not_interested": 0.10},
+    "insurance_coverage":     {"resolved": 0.60, "transferred": 0.25, "not_interested": 0.15},
+    "billing_dispute":        {"resolved": 0.35, "transferred": 0.55, "not_interested": 0.10},
+    "emergency":              {"transferred": 0.85, "resolved": 0.15},
+    "speak_to_human":         {"transferred": 0.75, "resolved": 0.20, "not_interested": 0.05},
+    "hours_and_location":     {"resolved": 0.90, "booked": 0.10},
 }
 
 AGENT_OPENERS = [
@@ -313,7 +335,7 @@ def main() -> None:
 
     for c in CLIENTS:
         pool = []
-        for i in range(int(c["per_weekday"] * 26)):
+        for i in range(max(60, int(c["per_weekday"] * 9))):
             caller_counter += 1
             h = hashlib.sha256(f"{c['slug']}:{caller_counter}".encode()).hexdigest()
             callers.append([caller_counter, c["id"], h, c["country"], None])
@@ -339,16 +361,21 @@ def main() -> None:
                 for _ in range(count):
                     inbound = rng.random() < c["inbound_share"]
                     direction = "inbound" if inbound else "outbound"
-                    cand = [v for v in version_rows if agent_by_id[v[1]]["direction"] == direction]
+                    def live(version_row, d):
+                        _, _agent, rel, ret = version_row
+                        if d < datetime.fromisoformat(rel).date():
+                            return False
+                        return not (ret and d >= datetime.fromisoformat(ret).date())
+
+                    cand = [v for v in version_rows
+                            if agent_by_id[v[1]]["direction"] == direction and live(v, day)]
                     if not cand:   # client has no agent in that direction (e.g. outbound-only)
                         direction = "outbound" if direction == "inbound" else "inbound"
-                        cand = [v for v in version_rows if agent_by_id[v[1]]["direction"] == direction]
-                    version_id, agent_id, released, retired = rng.choice(cand)
-                    released_dt = datetime.fromisoformat(released)
-                    if day < released_dt.date():
+                        cand = [v for v in version_rows
+                                if agent_by_id[v[1]]["direction"] == direction and live(v, day)]
+                    if not cand:
                         continue
-                    if retired and day >= datetime.fromisoformat(retired).date():
-                        continue
+                    version_id, agent_id, _released, _retired = rng.choice(cand)
                     hour = rng.choices(range(8, 19), weights=[2, 5, 8, 9, 8, 6, 7, 8, 6, 4, 2])[0]
                     minute = rng.randrange(0, 60)
                     started = local_dt(day, hour, minute, c["tz"])
@@ -397,35 +424,39 @@ def main() -> None:
 
                     # ------------------------------------------------ outcomes
                     outcome = None
+                    intent_name = None
+                    intent_id = None
                     if status == "completed":
+                        intent_name = pick(list((c.get("intent_mix") or INTENT_MIX).items()))
+                        intent_id = next(i for i, n, _ in INTENTS if n == intent_name)
+                        dist = dict(OUTCOME_BY_INTENT[intent_name])
+
+                        # Version effect is the story: a worse prompt books less.
                         effect = agent_by_id[agent_id]["version_effects"][version_id]
-                        p = c["booking"] * effect
                         if direction == "outbound":
-                            p *= 0.75
+                            effect *= 0.75
                         if objective == "qualify_lead":
-                            p *= 0.85
+                            effect *= 0.90
                         if weekday >= 5:
-                            p *= 0.9
-                        p = max(0.01, min(0.92, rng.gauss(p, p * 0.10)))
-                        roll = rng.random()
-                        if roll < p:
-                            outcome = "booked"
-                        elif roll < p + 0.10:
-                            outcome = "transferred"
-                        elif roll < p + 0.10 + 0.14:
-                            outcome = "not_interested"
-                        elif roll < p + 0.10 + 0.14 + 0.04:
-                            outcome = "callback_requested"
-                        else:
-                            outcome = "resolved"
+                            effect *= 0.92
+                        base_book = dist.get("booked", 0.0)
+                        p_book = min(0.95, base_book * effect)
+                        moved = p_book - base_book
+                        if moved < 0:
+                            dist["resolved"] = dist.get("resolved", 0.0) - moved
+                        elif moved > 0:
+                            take = min(moved, dist.get("resolved", 0.0))
+                            dist["resolved"] = dist.get("resolved", 0.0) - take
+                            p_book = base_book + take
+                        if p_book > 0:
+                            dist["booked"] = p_book
+                        outcome = pick([(k, v) for k, v in dist.items() if v > 0])
                     elif status == "voicemail":
                         outcome = "no_answer"
-                    else:
-                        outcome = None
+                        intent_name = "speak_to_human"
+                        intent_id = next(i for i, n, _ in INTENTS if n == intent_name)
 
                     if outcome:
-                        intent_name = pick(INTENT_BY_OUTCOME[outcome])
-                        intent_id = next(i for i, n, _ in INTENTS if n == intent_name)
                         resolved = outcome in ("booked", "resolved")
                         csat = None
                         if outcome in ("booked", "resolved") and rng.random() < 0.35:
@@ -438,10 +469,6 @@ def main() -> None:
                         tid = len(transcripts) + 1
                         n_turns = 2 if status == "voicemail" else rng.choice([6, 7, 8, 8, 9, 10, 12])
                         t_rows, cursor_ms, words = [], 0, 0
-                        intent_name = None
-                        if outcome:
-                            intent_name = next(n for i, n, _ in INTENTS
-                                               if i == outcomes[-1][1]) if outcomes and outcomes[-1][0] == call_id else None
                         for k in range(n_turns):
                             speaker = "agent" if k % 2 == 0 else "caller"
                             if k == 0:
@@ -517,6 +544,72 @@ def main() -> None:
                                            f"{rate:.5f}"])
                     calls[-1][11] = f"{round(total, 4):.4f}"
             day += timedelta(days=1)
+
+    # ---- pass 2: same-day callbacks -----------------------------------------
+    # A caller whose call was abandoned rings straight back. Without these the
+    # sessionisation query has almost nothing to find, and "how often do
+    # dropped calls come back as a second call" is a real client question.
+    client_by_id = {c["id"]: c for c in CLIENTS}
+    for row in list(calls):
+        (call_id, client_id, version_id, campaign_id, caller_id, direction, _started_s,
+         ended_s, _dur, status, _ended_by, _total) = row
+        if status != "abandoned" or rng.random() > 0.55:
+            continue
+        client = client_by_id[client_id]
+        started = datetime.fromisoformat(ended_s) + timedelta(seconds=rng.randint(40, 900))
+        if started.date() > END or (client_id, started) in seen_instants:
+            continue
+        seen_instants.add((client_id, started))
+        dur2 = int(max(45, min(600, rng.lognormvariate(4.9, 0.5))))
+        ended2 = started + timedelta(seconds=dur2)
+        new_id = len(calls) + 1
+        calls.append([new_id, client_id, version_id, campaign_id, caller_id, direction,
+                      started.isoformat(), ended2.isoformat(), dur2, "completed", "caller", "0.0000"])
+        intent_name = pick([("hours_and_location", 0.5), ("speak_to_human", 0.3),
+                            ("book_appointment", 0.2)])
+        intent_id = next(i for i, n, _ in INTENTS if n == intent_name)
+        outcome = pick([("resolved", 0.7), ("transferred", 0.2), ("callback_requested", 0.1)])
+        outcomes.append([new_id, intent_id, outcome, "true" if outcome == "resolved" else "false",
+                         None, f"{outcome.replace('_', ' ')} call about {intent_name.replace('_', ' ')}"])
+        tid = len(transcripts) + 1
+        t_rows, cursor_ms, words = [], 0, 0
+        for k in range(4):
+            speaker = "agent" if k % 2 == 0 else "caller"
+            if k == 0:
+                body = rng.choice(AGENT_OPENERS).format(client=client["name"])
+            elif speaker == "caller":
+                body = rng.choice(CALLER_LINES[intent_name])
+            else:
+                body = rng.choice(AGENT_LINES[intent_name])
+            length = int(max(900, min(9000, rng.lognormvariate(7.0, 0.35))))
+            t_rows.append([len(turns) + len(t_rows) + 1, tid, k, speaker, cursor_ms, cursor_ms + length,
+                           body, intent_id if speaker == "agent" and k == 2 else None,
+                           round(rng.uniform(-0.3, 0.8), 3), "false"])
+            cursor_ms += length
+            words += len(body.split())
+        transcripts.append([tid, new_id, "en-US", rng.choice(["deepgram", "assemblyai", "whisper"]),
+                            words, round(rng.uniform(0.88, 0.99), 3),
+                            (ended2 + timedelta(seconds=5)).isoformat()])
+        turns.extend(t_rows)
+        if outcome == "transferred":
+            requested = started + timedelta(seconds=int(dur2 * 0.6))
+            answered = requested + timedelta(seconds=rng.randint(20, 150)) if rng.random() < 0.7 else None
+            transfers.append([len(transfers) + 1, new_id, rng.choice(client["departments"]),
+                              f"{client['slug']}-queue", requested.isoformat(),
+                              answered.isoformat() if answered else None,
+                              "false" if answered else "true"])
+        card = rate_rows_by_client[client_id][
+            ("2026-08-01", "2026-10-01") if started.date() < date(2026, 10, 1) else ("2026-10-01", None)]
+        total = 0.0
+        for component, factor_comp in (("telephony", 1.0), ("stt", 1.0), ("llm", 1.0),
+                                       ("tts", 0.45), ("platform", 1.0)):
+            minutes = round(dur2 / 60.0 * factor_comp, 3)
+            rate = card[component]
+            total += round(minutes * rate, 6)
+            call_costs.append([len(call_costs) + 1, new_id, component, f"{minutes:.3f}", f"{rate:.5f}"])
+        calls[-1][11] = f"{round(total, 4):.4f}"
+        if caller_id not in caller_first_seen or started < caller_first_seen[caller_id]:
+            caller_first_seen[caller_id] = started
 
     for row in callers:
         first = caller_first_seen.get(row[0])

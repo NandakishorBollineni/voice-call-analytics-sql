@@ -18,7 +18,7 @@ SELECT c.call_id,
        c.direction,
        c.started_at,
        c.started_at::date                        AS call_date,
-       date_trunc('month', c.started_at)::date   AS call_month,
+       date_trunc('month', c.started_at AT TIME ZONE cl.timezone)::date AS call_month,
        c.duration_seconds,
        round(c.duration_seconds / 60.0, 2)       AS duration_minutes,
        c.status,
@@ -85,19 +85,19 @@ GROUP BY client_id, client_name, agent_id, agent_name, version_label;
 
 -- Campaign efficiency: what each outbound list actually produced.
 CREATE OR REPLACE VIEW v_campaign_efficiency AS
-SELECT client_id,
-       client_name,
-       campaign_id,
-       campaign_name,
-       campaign_channel,
+SELECT f.client_id,
+       f.client_name,
+       f.campaign_id,
+       f.campaign_name,
+       f.campaign_channel,
        cp.objective,
        count(*)                                       AS calls,
-       count(*) FILTER (WHERE booked)                 AS bookings,
-       round(count(*) FILTER (WHERE booked)::numeric / NULLIF(count(*), 0), 4) AS booking_rate,
-       round(sum(total_cost_usd), 2)                  AS cost_usd,
-       round(sum(total_cost_usd) / NULLIF(count(*) FILTER (WHERE booked), 0), 2) AS cost_per_booking_usd,
-       round(sum(booking_value_usd) FILTER (WHERE booked), 2) AS booked_value_usd
-FROM v_call_facts
-JOIN campaigns cp ON cp.campaign_id = v_call_facts.campaign_id
-WHERE v_call_facts.campaign_id IS NOT NULL
-GROUP BY client_id, client_name, campaign_id, campaign_name, campaign_channel, cp.objective;
+       count(*) FILTER (WHERE f.booked)               AS bookings,
+       round(count(*) FILTER (WHERE f.booked)::numeric / NULLIF(count(*), 0), 4) AS booking_rate,
+       round(sum(f.total_cost_usd), 2)                AS cost_usd,
+       round(sum(f.total_cost_usd) / NULLIF(count(*) FILTER (WHERE f.booked), 0), 2) AS cost_per_booking_usd,
+       round(sum(f.booking_value_usd) FILTER (WHERE f.booked), 2) AS booked_value_usd
+FROM v_call_facts f
+JOIN campaigns cp ON cp.campaign_id = f.campaign_id
+WHERE f.campaign_id IS NOT NULL
+GROUP BY f.client_id, f.client_name, f.campaign_id, f.campaign_name, f.campaign_channel, cp.objective;

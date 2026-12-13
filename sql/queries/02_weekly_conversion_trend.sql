@@ -3,7 +3,7 @@
 -- BrightSmile regression visible before the monthly report catches it.
 WITH weekly AS (
     SELECT cl.name                                 AS client_name,
-           date_trunc('week', c.started_at)::date  AS week_start,
+           date_trunc('week', c.started_at AT TIME ZONE cl.timezone)::date AS week_start,
            count(*)                                AS calls,
            count(*) FILTER (WHERE o.outcome = 'booked') AS bookings
     FROM calls c
@@ -11,7 +11,7 @@ WITH weekly AS (
     LEFT JOIN call_outcomes o ON o.call_id = c.call_id
     WHERE c.status = 'completed'
       AND c.started_at >= '2026-09-01'
-    GROUP BY cl.name, date_trunc('week', c.started_at)
+    GROUP BY cl.name, date_trunc('week', c.started_at AT TIME ZONE cl.timezone)
 ), scored AS (
     SELECT client_name,
            week_start,

@@ -1,20 +1,19 @@
--- "Which October calls mentioned a refund or a cancellation?" The kind of
--- question an agency gets in a client email, answered from the transcripts.
+-- "Which calls mentioned a refund or a cancellation?" The kind of question an
+-- agency gets by email, answered from the transcripts rather than from memory.
 -- This is the query the GIN index on turns.body exists for: without it
--- Postgres seq-scans every turn and the plan in docs/explain.md goes from
--- 40ms to 900ms+.
+-- Postgres seq-scans all 65k turns and the plan takes ~370ms, with it ~13ms.
+-- See docs/explain.md for both plans.
 SELECT c.call_id,
        cl.name            AS client_name,
        c.started_at,
        c.duration_seconds,
        c.total_cost_usd,
-       left(t.body, 110)  AS matched_turn
-FROM calls c
-JOIN clients cl      ON cl.client_id = c.client_id
-JOIN transcripts tr  ON tr.call_id = c.call_id
-JOIN turns t         ON t.transcript_id = tr.transcript_id
-WHERE c.client_id = 4
-  AND c.started_at >= '2026-10-01' AND c.started_at < '2026-11-01'
-  AND to_tsvector('english', t.body) @@ websearch_to_tsquery('english', 'refund OR cancel')
+       (array_agg(left(t.body, 100) ORDER BY t.turn_index))[1] AS first_matching_turn
+FROM turns t
+JOIN transcripts tr ON tr.transcript_id = t.transcript_id
+JOIN calls c        ON c.call_id = tr.call_id
+JOIN clients cl     ON cl.client_id = c.client_id
+WHERE to_tsvector('english', t.body) @@ websearch_to_tsquery('english', 'refund OR cancel')
+GROUP BY c.call_id, cl.name, c.started_at, c.duration_seconds, c.total_cost_usd
 ORDER BY c.started_at DESC
 LIMIT 25;
